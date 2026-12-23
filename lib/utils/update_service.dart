@@ -7,7 +7,7 @@ import 'package:path_provider/path_provider.dart';
 
 class UpdateService {
   static const String _githubApiUrl =
-      'https://api.github.com/repos/sgrkannada/Mr.Smart/releases/latest';
+      'https://api.github.com/repos/Sagarverse/Mr-Smart/releases/latest';
 
   Future<Map<String, String>?> checkForUpdate({Function(String)? onStatus}) async {
     try {
