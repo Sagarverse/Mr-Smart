@@ -5,7 +5,7 @@
 ### Slide 1: Title Slide
 *   **Title:** Smart Bro: Your AI-Powered Academic Companion
 *   **Tagline:** Empowering Students with Intelligent Learning Tools
-*   **Presented by:** sgrkannada (Your Name/Team Name)
+*   **Presented by:** Sagarverse (Your Name/Team Name)
 
 ### Slide 2: Introduction - The Academic Challenge
 *   **Problem Statement:** Students today face immense pressure, information overload, and a lack of personalized learning experiences.
@@ -83,5 +83,5 @@
 *   **Smart Bro:** More than an app, it's a partner in your academic journey.
 *   **Empower Your Learning:** Experience the future of education.
 *   **Call to Action:** "Try Smart Bro Today!" or "Visit our GitHub repository to learn more!"
-*   **Project Link:** [https://github.com/sgrkannada/Mr.Smart.git](https://github.com/sgrkannada/Mr.Smart.git)
+*   **Project Link:** [https://github.com/Sagarverse/Mr-Smart.git](https://github.com/Sagarverse/Mr-Smart.git)
 *   **Thank You!**
